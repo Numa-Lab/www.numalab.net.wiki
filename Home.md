@@ -1,4 +1,4 @@
-Original Repo https://github.com/Numa-Lab/www.numalab.net/wiki
+Original Repo https://github.com/Numa-Lab/www.numalab.net
 
 Welcome to the www.numalab.net wiki!
 
