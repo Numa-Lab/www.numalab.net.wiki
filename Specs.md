@@ -18,7 +18,7 @@
 
  - Bootstrap v4.3.1
 
-   https://getbootstrap.com/docs/3.4/
+   https://getbootstrap.com/
 
  - jqBootstrapValidation v1.3.6
 
