@@ -8,10 +8,6 @@
    https://github.com/raviriley/agency-jekyll-theme
 
 ## CSS
- - Font Awesome Free 5.10.2
-
-   https://fontawesome.com/
-
  - Google Fonts
 
    https://fonts.googleapis.com/css?family=Montserrat:400,700
@@ -40,6 +36,10 @@
  - Bootstrap v4.3.1
 
    https://getbootstrap.com/
+
+ - Font Awesome Free 6
+
+   https://fontawesome.com/
 
  - jqBootstrapValidation v1.3.6
 
